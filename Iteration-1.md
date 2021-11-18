@@ -1,6 +1,6 @@
 Iteration 1
 # Requirement
 # Analisys
-# Desing
+# Design
 # Implementation
 # Testing
