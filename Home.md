@@ -7,4 +7,5 @@ You can find the iterations documentation on each page of the wiki. On the right
 
 Also it will be added the documentation relating to the testing of each iteration and maintenance for the whole sowtfare product.
 
+## Meetings
 The meetings of the group members by the moment can be found in the link to the whole documentation of the project, which is the following: https://drive.google.com/drive/folders/1IiYxK9NM7DBZ04Yf7-FC8ixk0vPpGNUF?usp=sharing
