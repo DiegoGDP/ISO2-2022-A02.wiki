@@ -6,19 +6,19 @@ we stated that we will work on 6 iterations corresonding to 6 use cases.
 It is also calculated the cost of each iteration and the total cost, corresponding to the
 amount of hours dedicated that has been estimated. In the following document, it is shown the initial statement analysis: 
 
-# ITERATION 0 DOCUMENTATION 
+## ITERATION 0 DOCUMENTATION 
 https://docs.google.com/document/d/1hPxwOpbOdyRMLV7qhKCswa-vJQl4VzSQovb38p20_yc/edit?usp=sharing
  
 In this initial iteration we created a plannification time table in where
 it is represented how the iterations will be worked on, by overlapping them. 
 All of this is represented by the following time table:
 
-# PLANIFICATION
+## PLANIFICATION
 https://docs.google.com/document/d/1xLe7hXSHI32sztkZoyHN86yZw59RNjIA/edit?usp=sharing&ouid=118316617235107714363&rtpof=true&sd=true
 
 Also we decided how to divide the workload between the 6 members of the team. We used a calendar
 to plannificate every day workload for each iteration, by following the plannification time table.
 The first version of the calendar is the following: 
 
-# CALENDAR
+## CALENDAR
 https://docs.google.com/document/d/1dnij77AqjvZCSDvmENNm2Y5M3hruh_jc/edit?usp=sharing&ouid=118316617235107714363&rtpof=true&sd=true
