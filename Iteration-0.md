@@ -26,6 +26,7 @@ https://docs.google.com/document/d/1xLe7hXSHI32sztkZoyHN86yZw59RNjIA/edit?usp=sh
 
 Also we decided how to divide the workload between the 6 members of the team. We used a calendar
 to plannificate every day workload for each iteration, by following the plannification time table.
+We considered weekends and the 6th and 8th of December as days off.
 The first version of the calendar is the following: 
 
 https://docs.google.com/document/d/1dnij77AqjvZCSDvmENNm2Y5M3hruh_jc/edit?usp=sharing&ouid=118316617235107714363&rtpof=true&sd=true
