@@ -1,5 +1,5 @@
 
-## ITERATION 0 DOCUMENTATION 
+## Iteration 0 documentation
 
 In this iteration 0 we have reviewed the proyect in several meeting (all of this is reflected on the meeting documents) to analyze the 
 workload of the proyect and the statement of the given problem.
@@ -11,7 +11,7 @@ amount of hours dedicated that has been estimated. In the following document, it
 
 https://docs.google.com/document/d/1hPxwOpbOdyRMLV7qhKCswa-vJQl4VzSQovb38p20_yc/edit?usp=sharing
 
-## PLANIFICATION 
+## Planification
 
 In this initial iteration we created a plannification time table in where
 it is represented how the iterations will be worked on, by overlapping them. 
@@ -19,7 +19,7 @@ All of this is represented by the following time table:
 
 https://docs.google.com/document/d/1xLe7hXSHI32sztkZoyHN86yZw59RNjIA/edit?usp=sharing&ouid=118316617235107714363&rtpof=true&sd=true
 
-## CALENDAR
+## Calendar
 
 Also we decided how to divide the workload between the 6 members of the team. We used a calendar
 to plannificate every day workload for each iteration, by following the plannification time table.
