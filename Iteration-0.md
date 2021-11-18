@@ -18,4 +18,5 @@ Also we decided how to divide the workload between the 6 members of the team. We
 to plannificate every day workload for each iteration, by following the plannification time table.
 The first version of the calendar is the following: 
 
-//include calendar 
+![](https://drive.google.com/file/d/10t0SAKQUJPZOvOxz4Rh1u4ovv3eDjuYI/view?usp=sharing)
+![](https://drive.google.com/file/d/1CYeZ6fLPOZWMakOlSr5ZQbnmGJfMfCG2/view?usp=sharing)
