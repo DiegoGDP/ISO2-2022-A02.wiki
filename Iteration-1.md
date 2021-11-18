@@ -1,6 +1,6 @@
 Iteration 1
 # Requirement
-# Analisys
+# Analysis
 # Design
 ## Class Diagram
 # Implementation
