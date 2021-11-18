@@ -26,3 +26,5 @@ to plannificate every day workload for each iteration, by following the plannifi
 The first version of the calendar is the following: 
 
 https://docs.google.com/document/d/1dnij77AqjvZCSDvmENNm2Y5M3hruh_jc/edit?usp=sharing&ouid=118316617235107714363&rtpof=true&sd=true
+
+![noviembre_cal_v0 0 0](https://user-images.githubusercontent.com/91946698/142451025-808a1ff3-0223-4607-8754-d3c681d102de.PNG)
