@@ -1,5 +1,4 @@
-# Iteration 1
-## Requirement
+# Requirement
 ### Textual Analysis v0.0.0
 - Textual Analysis-It1-0.0.0 -> Diego 16/11/2021: The requirements for iteration 1 were extracted from the whole list of requirements.
 ### Textual Analysis v0.0.1
@@ -8,9 +7,9 @@
 - RequirementDiagram-It1-0.0.0 -> Diego 16/11/2021: The requirement diagram for the functional requirements indicated for this iteration was created.
 ### Use Case Diagram v0.0.0
 - UseCaseDiagram-It1-0.0.0 -> Diego 16/11/2021: An use case diagram was also created for the purpose of this iteration.
-## Analysis
-## Design
+# Analysis
+# Design
 ### Class Diagram v0.0.0
 - Class Diagram-It1-0.0.0 -> Carolina and Marcos 17/11/2021: Create the necesary classes to implement the use case(IU_login,AuthenticatorManager,User,Admin,Broker)
-## Implementation
-## Testing
+# Implementation
+# Testing
