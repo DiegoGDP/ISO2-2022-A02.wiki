@@ -18,4 +18,5 @@
 ### Sequence Diagram v0.0.0
 - Sequence Diagram-it1-0.0.0 -> Carolina and Marcos 22/11/2021: Create sequence diagram for login and the alternative case.
 # Implementation
+- Persistence-It1-v0.0.0 -> Pablo 22/11/2021: Persistence layer was uploaded.
 # Testing
