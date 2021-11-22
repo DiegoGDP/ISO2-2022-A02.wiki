@@ -13,8 +13,8 @@
 # Design
 ### Class Diagram v0.0.1
 - Class Diagram-It1-0.0.0 -> Carolina and Marcos 17/11/2021: Create the necesary classes to implement the use case(IU_login,AuthenticatorManager,User,Admin,Broker)
--Class Diagram-It1-0.0.1 -> Carolina and Marcos 22/11/2021: Inherit the admin class from the user
+- Class Diagram-It1-0.0.1 -> Carolina and Marcos 22/11/2021: Inherit the admin class from the user
 ### Sequence Diagram v0.0.0
--Sequence Diagram-it1-0.0.0 -> Carolina and Marcos 22/11/2021: Create sequence diagram for login and the alternative case.
+- Sequence Diagram-it1-0.0.0 -> Carolina and Marcos 22/11/2021: Create sequence diagram for login and the alternative case.
 # Implementation
 # Testing
