@@ -21,4 +21,5 @@
 Since the implementation phase was delayed, the planning was pushed forward a few days.
 - Persistence-It1-v0.0.0 -> Pablo 22/11/2021: Persistence layer was uploaded.
 - Domain-It1-v0.0.0 -> Diego 22/11/2021: Domain layer and its corresponding classes were also added.
+- Presentation-It1-v0.0.0 -> Rosa 22/11/2021: Presentation layer  has been uploaded and its corresponding classes were also added.
 # Testing
