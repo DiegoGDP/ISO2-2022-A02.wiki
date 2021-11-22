@@ -8,6 +8,8 @@
 ### Use Case Diagram v0.0.0
 - UseCaseDiagram-It1-0.0.0 -> Diego 16/11/2021: An use case diagram was also created for the purpose of this iteration.
 # Analysis
+- AnalysisDiagram-Client-It1-0.0.0 -> Ángel 17/11/2021: The different classes for the client analysis diagram have been added. 
+- AnalysisDiagram-Server-It1-0.0.0 -> Ángel 17/11/2021: The different classes for the server analysis diagram have been added. 
 # Design
 ### Class Diagram v0.0.0
 - Class Diagram-It1-0.0.0 -> Carolina and Marcos 17/11/2021: Create the necesary classes to implement the use case(IU_login,AuthenticatorManager,User,Admin,Broker)
