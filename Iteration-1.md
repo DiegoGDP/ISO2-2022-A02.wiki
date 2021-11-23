@@ -13,10 +13,10 @@
 ## Analysis Class Diagram Server v0.1.0
 - Analysis Class Diagram Server-It1-v0.0.0 -> Ángel 17/11/2021: The different classes for the server analysis diagram have been added.
 - Analysis Class Diagram Server-It1-v0.1.0 -> Ángel 23/11/2021: Correction of the users and classes for the server analysis diagram have been added.
-##Communication Diagram Client v0.0.1
+## Communication Diagram Client v0.0.1
 - Communication Diagram Client-It1-v0.0.0 -> Ángel 22/11/2021: Create the communication Diagram for the authentication of the user.
 - Communication Diagram Client-It1-v0.0.1 -> Ángel 23/11/2021: Improved version of the communication Diagram for the authentication of the user.
-##Communication Diagram Server v0.0.1
+## Communication Diagram Server v0.0.1
 - Communication Diagram Server-It1-v0.0.0 -> Ángel 22/11/2021: Create the communication Diagram of the server for the authentication of the user.
 - Communication Diagram Server-It1-v0.0.1 -> Ángel 23/11/2021: Improved version of the communication Diagram of the server for the authentication of the user.
 # Design
