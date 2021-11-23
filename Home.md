@@ -7,7 +7,7 @@ You can find the iterations documentation on each page of the wiki. On the right
 
 Also it will be added the documentation relating to the testing of each iteration and maintenance for the whole sowtfare product.
 
-## Meetings
+# Meetings
 To work on the project in group and perform the important decisions we had to face, we established several meetings. We wrote down the improvements we did each day and the future tasks the group members must work on. The documents recording all of the meetings are the following: (organized in order of day)
 
 ### _Meeting - 07/10/2021_
