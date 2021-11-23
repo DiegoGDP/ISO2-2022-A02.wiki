@@ -14,7 +14,7 @@ https://docs.google.com/document/d/1hPxwOpbOdyRMLV7qhKCswa-vJQl4VzSQovb38p20_yc/
 ## Planification
 
 In this initial iteration we created a plannification time table in where
-it is represented how the iterations will be worked on, by overlapping them. 
+it is represented how the iterations will be worked on, by overlapping them.
 All of this is represented by the following time table:
 
 https://docs.google.com/document/d/1xLe7hXSHI32sztkZoyHN86yZw59RNjIA/edit?usp=sharing&ouid=118316617235107714363&rtpof=true&sd=true
@@ -27,9 +27,7 @@ https://docs.google.com/document/d/1xLe7hXSHI32sztkZoyHN86yZw59RNjIA/edit?usp=sh
 Also we decided how to divide the workload between the 6 members of the team. We used a calendar
 to plannificate every day workload for each iteration, by following the plannification time table.
 We considered weekends and the 6th and 8th of December as days off.
-The first version of the calendar is the following: 
+The current version of the calendar is the following, after modifying it because of a delay in implementation in iteration 1: 
 
 https://docs.google.com/document/d/1dnij77AqjvZCSDvmENNm2Y5M3hruh_jc/edit?usp=sharing&ouid=118316617235107714363&rtpof=true&sd=true
 
-![noviembre_cal_v0 0 0](https://user-images.githubusercontent.com/91946698/142469200-bc78daec-7c9a-43ec-a6df-fc339c5fb331.PNG)
-![diciembre_cal_v0 0 0](https://user-images.githubusercontent.com/91946698/142451115-9ea26d63-2a40-4bdd-a615-80489ffb554f.PNG)
