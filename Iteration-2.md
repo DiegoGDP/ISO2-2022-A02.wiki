@@ -1,7 +1,7 @@
 # Requirement
 
 ## Textual Analysis v0.0.0
-- Textual Analysis-It2-v0.0.0 -> Rosa 25/11/2021: The requirements for the Iterations 2 were extracted from the list of requirements. Alternative scenarios have been added.
+- Textual Analysis-It2-v0.0.0 -> Rosa 25/11/2021: The requirements for the Iteration 2 were extracted from the list of requirements. Alternative scenarios have been added.
 
 ## Requirement Diagram v0.0.0
 
