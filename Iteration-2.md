@@ -6,7 +6,7 @@
 ## Requirement Diagram v0.0.0
 
 ## Use Case Diagram v0.0.0
--UseCaseDiagram-It2-v0.0.0 -> Rosa 25/11/2021: The use case diagram for the Client side of the application was created for this iteration.
+- UseCaseDiagram-It2-v0.0.0 -> Rosa 25/11/2021: The use case diagram for the Client side of the application was created for this iteration.
 
 # Analysis
 
