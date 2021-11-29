@@ -20,7 +20,7 @@ Analysis Class Diagram Client-It1-v0.0.0 -> Marcos y Carolina29/11/2021: The dif
 ## Communication Diagram Client v0.0.0
 Analysis Class Diagram Client-It1-v0.0.0 -> Marcos y Carolina 29 /11/2021: The different classes for the client communication diagram have been added.
 ## Communication Diagram Server v0.0.0
-Analysis Class Diagram Client-It1-v0.0.0 -> Marcos y Carolina 29/11/2021: The different classes for the client analysis diagram have been added.
+Analysis Class Diagram Client-It1-v0.0.0 -> Marcos y Carolina 29/11/2021: The different classes for the server analysis diagram have been added.
 
 # Design 
 
