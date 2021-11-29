@@ -24,7 +24,13 @@ AnalysisClassDiagramClient-It2-v0.0.0 -> Marcos and Carolina 29/11/2021: The dif
 
 # Design 
 
-## Class Diagram v0.0.0
+## Class Diagram Client v0.0.0
+ClassDiagramClient-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram for the client side was added.
+
+## Class Diagram Server v0.0.0
+ClassDiagramServer-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram for the server side was added.
+
+Corresponding issue: 
 
 ## Sequence Diagram v0.0.0
 
