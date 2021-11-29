@@ -30,7 +30,7 @@ ClassDiagramClient-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram 
 ## Class Diagram Server v0.0.0
 ClassDiagramServer-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram for the server side was added.
 
-Corresponding issue: 
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/11
 
 ## Sequence Diagram v0.0.0
 
