@@ -12,26 +12,30 @@
 # Analysis
 
 ## Analysis Class Diagram Client v0.0.0
-AnalysisClassDiagramClient-It2-v0.0.0 -> Marcos and Carolina 29/11/2021: The different classes for the client analysis diagram have been added.
+- AnalysisClassDiagramClient-It2-v0.0.0 -> Marcos and Carolina 29/11/2021: The different classes for the client analysis diagram have been added.
 
 ## Analysis Class Diagram Server v0.0.0
-AnalysisClassDiagramClient-It2-v0.0.0 -> Marcos and Carolina29/11/2021: The different classes for the server analysis diagram have been added.
+- AnalysisClassDiagramClient-It2-v0.0.0 -> Marcos and Carolina29/11/2021: The different classes for the server analysis diagram have been added.
 
 ## Communication Diagram Client v0.0.0
-AnalysisClassDiagramClient-It2-v0.0.0 -> Marcos and Carolina 29 /11/2021: The different classes for the client communication diagram have been added.
+- AnalysisClassDiagramClient-It2-v0.0.0 -> Marcos and Carolina 29 /11/2021: The different classes for the client communication diagram have been added.
 ## Communication Diagram Server v0.0.0
-AnalysisClassDiagramClient-It2-v0.0.0 -> Marcos and Carolina 29/11/2021: The different classes for the server analysis diagram have been added.
+- AnalysisClassDiagramClient-It2-v0.0.0 -> Marcos and Carolina 29/11/2021: The different classes for the server analysis diagram have been added.
 
 # Design 
 
 ## Class Diagram Client v0.0.0
-ClassDiagramClient-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram for the client side was added.
+- ClassDiagramClient-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram for the client side was added.
 
 ## Class Diagram Server v0.0.0
-ClassDiagramServer-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram for the server side was added.
+- ClassDiagramServer-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram for the server side was added.
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/11
 
 ## Sequence Diagram v0.0.0
+
+- Sequence Diagram-It2-v0.0.0 -> Rosa 30/11/2021: Create sequence diagram for the manage database use case.
+
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/13
 
 # Implementation
