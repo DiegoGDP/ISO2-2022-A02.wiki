@@ -1,4 +1,8 @@
 # Requirement
 ## Textual Analysis v0.0.0
+- TextualAnalysis-It4-v0.0.0 -> Pablo 30/11/2021: The analysisi of the Iteration 4 was uploaded. Alternative scenarios have been added.
 ## Requirement Diagram v0.0.0
+- RequirementDiagram-It4-v0.0.0 -> Carolina 30/11/2021: The requirements diagram for the Iteration 4 was uploaded.
 ## Use Case Diagram v0.0.0
+- UseCaseDiagram-It4-v0.0.0-Client -> Pablo 30/11/2021: The use case diagram of the client for the Iteration 4 was uploaded.
+- UseCaseDiagram-It4-v0.0.0-Server -> Carolina 30/11/2021: The use case diagram of the server for the Iteration 4 was uploaded.
