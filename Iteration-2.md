@@ -55,3 +55,5 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/13
 - Persistence-It2-v0.0.0 -> 
 - Domain-It2-v0.0.0 -> Rosa 02/12/2021: Disease and Disease Manager were uploaded to this layer. The maven project was created.
 - Presentation-It2-v0.0.0 -> 
+
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/18
