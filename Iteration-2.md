@@ -45,7 +45,8 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/11
 
 ## Sequence Diagram v0.0.0
 
-- Sequence Diagram-It2-v0.0.0 -> Marcos and Rosa 30/11/2021: Create sequence diagram for the manage database use case.
+- Sequence Diagram-It2-v0.0.0 -> Marcos and Rosa 30/11/2021: Create sequence diagram for the manage database use case. 02/12/2021 several changes were performed during this day meeting according to domain classes.
+
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/13
 
