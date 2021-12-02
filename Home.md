@@ -5,7 +5,7 @@ Welcome to the ISO2-2022-A02 wiki!
 In this Wiki you can find the process of the development for the laboratory project of Software Engineering of 2021.
 You can find the iterations documentation on each page of the wiki. On the right menu you have link to each page  --------> 
 
-Also it will be added the documentation relating to the testing of each iteration and maintenance for the whole sowtfare product.
+Also it will be added the documentation relating to the testing of each iteration and maintenance for the whole software product.
 
 # Meetings
 To work on the project in group and perform the important decisions we had to face, we established several meetings. We wrote down the improvements we did each day and the future tasks the group members must work on. The documents recording all of the meetings are the following: (organized in order of day)
