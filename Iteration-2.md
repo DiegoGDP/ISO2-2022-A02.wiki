@@ -3,8 +3,12 @@
 ## Textual Analysis v0.0.0
 - TextualAnalysis-It2-v0.0.0 -> Rosa 25/11/2021: The requirements for the Iteration 2 were extracted from the list of requirements. Alternative scenarios have been added.
 
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/10
+
 ## Requirement Diagram v0.0.0
 - RequirementDiagram-It2-v0.0.0 -> Ángel 25/11/2021: the requirements diagram for the requirements of this iteration was created.
+
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/10
 
 ## Use Case Diagram v0.0.0
 - UseCaseDiagram-Client-It2-v0.0.1-> Rosa 25/11/2021: The use case diagram for the Client side of the application was created for this iteration.
