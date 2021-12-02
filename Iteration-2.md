@@ -57,4 +57,4 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/13
 - Presentation-It2-v0.0.0 -> 
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/18
-Corresponding commits: https://github.com/DiegoGDP/ISO2-2022-A02/compare/Iteration2
+\nCorresponding commits: https://github.com/DiegoGDP/ISO2-2022-A02/compare/Iteration2
