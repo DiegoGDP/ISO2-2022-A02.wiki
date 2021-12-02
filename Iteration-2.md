@@ -15,19 +15,19 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/10
 
 # Analysis
 
-## Analysis Class Diagram Client v0.0.0
+## Analysis Class Diagram Client v0.1.1
 - AnalysisClassDiagramClient-It2-v0.0.0 -> Marcos and Carolina 29/11/2021: The different classes for the client analysis diagram have been added.
 - AnalysisClassDiagramClient-It2-v0.1.1 -> Marcos and Carolina 02/12/2021: Virus logic has been added according to the requirement.
 
-## Analysis Class Diagram Server v0.0.0
+## Analysis Class Diagram Server v0.1.1
 - AnalysisClassDiagramSercer-It2-v0.0.0 -> Marcos and Carolina29/11/2021: The different classes for the server analysis diagram have been added.
 - AnalysisClassDiagramsServer-It2-v0.1.1 -> Marcos and Carolina 02/12/2021: Virus logic has been added according to the requirement.
 
-## Communication Diagram Client v0.0.0
+## Communication Diagram Client v0.1.1
 - CommunicationDiagramClient-It2-v0.0.0 -> Marcos and Carolina 29 /11/2021: The different classes for the client communication diagram have been added.
 - CommunicationDiagramClient-It2-v0.1.1 -> Marcos and Carolina 2/12/2021: Virus logic has been added according to the requirement.
 
-## Communication Diagram Server v0.0.0
+## Communication Diagram Server v0.1.1
 - CommunicationDiagramServer-It2-v0.0.0 -> Marcos and Carolina 29/11/2021: The different classes for the server analysis diagram have been added.
 - CommunicationDiagramServer-It2-v0.1.1 -> Marcos and Carolina 2/12/2021: Virus logic has been added according to the requirement.
 
