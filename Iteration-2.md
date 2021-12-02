@@ -25,11 +25,11 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/10
 
 ## Communication Diagram Client v0.0.0
 - CommunicationDiagramClient-It2-v0.0.0 -> Marcos and Carolina 29 /11/2021: The different classes for the client communication diagram have been added.
-- CommunicationDiagramClient-It2-v0.1.1 -> Marcos and Carolina 29 /11/2021: Virus logic has been added according to the requirement.
+- CommunicationDiagramClient-It2-v0.1.1 -> Marcos and Carolina 2/12/2021: Virus logic has been added according to the requirement.
 
 ## Communication Diagram Server v0.0.0
 - CommunicationDiagramServer-It2-v0.0.0 -> Marcos and Carolina 29/11/2021: The different classes for the server analysis diagram have been added.
-- CommunicationDiagramServer-It2-v0.1.1 -> Marcos and Carolina 29 /11/2021: Virus logic has been added according to the requirement.
+- CommunicationDiagramServer-It2-v0.1.1 -> Marcos and Carolina 2/12/2021: Virus logic has been added according to the requirement.
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/15
 
