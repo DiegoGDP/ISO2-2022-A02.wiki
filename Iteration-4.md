@@ -15,10 +15,10 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/12#issue-1
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/12#issue-1067095657
 
-##Class Diagram v0.0.0
+## Class Diagram v0.0.0
 
--Class Diagram-It4-v0.0.0-Server-> Pablo and Carolina 1/12/2021: The class diagram of the server for the Iteration 4 was uploaded
+- Class Diagram-It4-v0.0.0-Server-> Pablo and Carolina 1/12/2021: The class diagram of the server for the Iteration 4 was uploaded
 
-##Sequence Diagram v0.0.0
+## Sequence Diagram v0.0.0
 
--Sequence  Diagram-It4-v0.0.0-Server-> Pablo and Carolina 1/12/2021: The sequence diagram of the server for the Iteration 4 was uploaded
+- Sequence  Diagram-It4-v0.0.0-Server-> Pablo and Carolina 1/12/2021: The sequence diagram of the server for the Iteration 4 was uploaded
