@@ -9,6 +9,9 @@
 ## Use Case Diagram v0.0.0
 - UseCaseDiagram-Client-It2-v0.0.1-> Rosa 25/11/2021: The use case diagram for the Client side of the application was created for this iteration.
 - UseCaseDiagram-Server-It2-v0.0.1 -> Ángel 25/11/2021: The use case diagram for the Server side of the application was created for this iteration.
+
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/10
+
 # Analysis
 
 ## Analysis Class Diagram Client v0.0.0
