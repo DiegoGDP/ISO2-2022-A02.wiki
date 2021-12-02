@@ -31,6 +31,9 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/4
 - Class Diagram-It1-v0.0.1 -> Carolina and Marcos 22/11/2021: The admin class now inherits from the user class.
 ## Sequence Diagram v0.0.0
 - Sequence Diagram-It1-v0.0.0 -> Carolina and Marcos 22/11/2021: Create sequence diagram for login and the alternative case.
+
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/2
+
 # Implementation
 Since the implementation phase was delayed, the planning was pushed forward a few days.
 - Persistence-It1-v0.0.0 -> Pablo 22/11/2021: Persistence layer was uploaded.
