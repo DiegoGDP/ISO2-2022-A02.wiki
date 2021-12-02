@@ -33,3 +33,6 @@ https://docs.google.com/document/d/1-tGV-NzK1zWg2K2b0ltux0EX65FwOk3vxfE718ljdw4/
 
 ## _Meeting - 23/11/2021_
 https://docs.google.com/document/d/1-tGV-NzK1zWg2K2b0ltux0EX65FwOk3vxfE718ljdw4/edit?usp=sharing 
+
+## _Meeting - 2/12/2021
+https://docs.google.com/document/d/1LoIklqjLVvR6uLCLgbdlvMHXM9QX56RIlzh1fXJY8Uc/edit
