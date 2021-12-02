@@ -30,3 +30,9 @@ Since the implementation phase was delayed, the planning was pushed forward a fe
 - Persistence-It1-v0.0.0 -> Pablo 22/11/2021: Persistence layer was uploaded.
 - Domain-It1-v0.0.0 -> Diego 22/11/2021: Domain layer and its corresponding classes were also added.
 - Presentation-It1-v0.0.0 -> Rosa 22/11/2021: Presentation layer  has been uploaded and its corresponding classes were also added.
+
+Corresponding commits: 
+https://github.com/DiegoGDP/ISO2-2022-A02/commit/343d607d8aa5d2c093381ab649043f95a6b39427
+https://github.com/DiegoGDP/ISO2-2022-A02/commit/29b056afec08838ba51bb100b44ae8299112a372
+https://github.com/DiegoGDP/ISO2-2022-A02/commit/b35da1bd11d1050b1dd451e5c81d0d7dddf1c5f9
+https://github.com/DiegoGDP/ISO2-2022-A02/commit/7ecc97e323f4145f6882dbd74650ef63851f6766
