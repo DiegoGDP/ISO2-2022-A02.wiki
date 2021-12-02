@@ -13,11 +13,24 @@
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/12
 
 # Analysis
+## Communication Diagram It4-v0.0.0 server
+- Communication Diagram It4-v0.0.0 server -> Pablo 01/12/2021: The communication diagram of the server refering to the analysis part of the iteration 4 was uploaded.
+## Communication Diagram It4-v0.0.0 client
+- Communication Diagram It4-v0.0.0 client-> Carolina 01/12/2021: The communication diagram of the client refering to the analysis part of the iteration 4 was uploaded.
+## Analysis Diagram It4-v0.0.0 server
+- Analysis Diagram It4-v0.0.0 server -> Pablo 01/12/2021: The analysis diagram of the server refering to the analysis part of the iteration 4 was uploaded.
+## Analysis Diagram It4-v0.0.0 client
+- Analysis Diagram It4-v0.0.0 client-> Carolina 01/12/2021: The analysis diagram of the client refering to the analysis part of the iteration 4 was uploaded.
+
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/14#issue-1068084983
 
 # Design
 
-## Class Diagram v0.0.0
-- Class Diagram-It4-v0.0.0-Server-> Pablo and Carolina 02/12/2021: The class diagram of the server for the Iteration 4 was uploaded
+## Class Diagram It4-v0.0.0 server
+- Class Diagram It4-v0.0.0 server-> Pablo 02/12/2021: The class diagram of the server for the part of design of iteration 4 was uploaded.
 
-## Sequence Diagram v0.0.0
-- Sequence  Diagram-It4-v0.0.0-Server-> Pablo and Carolina 02/12/2021: The sequence diagram of the server for the Iteration 4 was uploaded
+## Class Diagram It4-v0.1.0 client
+- Class Diagram It4-v0.1.0 client-> Pablo 02/12/2021: The class diagram of the client for the part of design of iteration 4 was uploaded.
+
+## Sequence Diagram It4-v0.1.0
+- Sequence  Diagram-It4-v0.0.0-> Pablo 02/12/2021: The sequence diagram for the part of design of iteration 4 was uploaded.
