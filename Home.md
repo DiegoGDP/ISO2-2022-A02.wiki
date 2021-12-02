@@ -13,7 +13,7 @@ To work on the project in group and perform the important decisions we had to fa
 ## _Meeting - 07/10/2021_
 https://docs.google.com/document/d/1X9QJP_47-JIcZlaf9JDZzO6PMPQzLVcKhpVZJwBNO5U/edit?usp=sharing
 
-## Meeting - 25/10/2021_
+## _Meeting - 25/10/2021_
 https://docs.google.com/document/d/1IED2T7FNFaa7PsoMn9g9JexQDdbDE9aVT930A_r9Fcg/edit?usp=sharing
 
 ## _Meeting - 01/11/2021_
@@ -34,5 +34,5 @@ https://docs.google.com/document/d/1-tGV-NzK1zWg2K2b0ltux0EX65FwOk3vxfE718ljdw4/
 ## _Meeting - 23/11/2021_
 https://docs.google.com/document/d/1-tGV-NzK1zWg2K2b0ltux0EX65FwOk3vxfE718ljdw4/edit?usp=sharing 
 
-## _Meeting - 2/12/2021
-https://docs.google.com/document/d/1LoIklqjLVvR6uLCLgbdlvMHXM9QX56RIlzh1fXJY8Uc/edit
+## _Meeting - 02/12/2021_
+https://docs.google.com/document/d/1LoIklqjLVvR6uLCLgbdlvMHXM9QX56RIlzh1fXJY8Uc/edit?usp=sharing
