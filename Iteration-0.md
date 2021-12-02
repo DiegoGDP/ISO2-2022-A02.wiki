@@ -1,4 +1,4 @@
-# Iteration 0 documentation
+# Documentation
 
 In this iteration 0 we have reviewed the proyect in several meeting (all of this is reflected on the meeting documents) to analyze the 
 workload of the proyect and the statement of the given problem.
