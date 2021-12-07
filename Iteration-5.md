@@ -1,0 +1,41 @@
+# Requirement
+
+## Textual Analysis v0.0.0
+- TextualAnalysis-It5-v0.0.0 -> Ángel 07/12/2021:
+
+## Requirement Diagram v0.0.0
+- RequirementDiagram-It5-v0.0.0 -> Ángel 07/12/2021:
+
+
+## Use Case Diagram v0.0.0
+- UseCaseDiagram-Client-It5-v0.0.0 -> Ángel 07/12/2021:
+- UseCaseDiagram-Server-It5-v0.0.0 -> Ángel 07/12/2021:
+
+Corresponding issue:
+
+# Analysis
+
+## Analysis Class Diagram Client v0.0.0
+- AnalysisClassDiagramClient-It5-v0.0.0 -> 
+
+## Analysis Class Diagram Server v0.0.0
+- AnalysisClassDiagramSercer-It5-v0.0.0 -> 
+
+## Communication Diagram Client v0.0.0
+- CommunicationDiagramClient-It5-v0.0.0 -> 
+
+## Communication Diagram Server v0.0.0
+- CommunicationDiagramServer-It5-v0.0.0 -> 
+
+# Design 
+
+## Class Diagram Client v0.0.0
+- ClassDiagramClient-It5-v0.0.0 -> 
+
+## Sequence Diagram v0.0.0
+- Sequence Diagram-It5-v0.0.0 -> 
+
+# Implementation
+
+- Domain-It5-v0.0.0 -> 
+- Presentation-It5-v0.0.0 -> 
