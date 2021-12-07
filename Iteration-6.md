@@ -1,0 +1,39 @@
+# Requirement
+
+## Textual Analysis v0.0.0
+- TextualAnalysis-It6-v0.0.0 -> Rosa 07/12/2021: The requirements for the Iteration 6 were extracted from the list of requirements. Alternative scenarios have been added.
+
+## Requirement Diagram v0.0.0
+- RequirementDiagram-It6-v0.0.0 -> Rosa 07/12/2021: the requirements diagram for the functional requirements of this iteration was created.
+
+
+## Use Case Diagram v0.0.0
+- UseCaseDiagram-Client-It6-v0.0.0 -> Rosa 07/12/2021: The use case diagram for the Client side of the application was created for this iteration.
+- UseCaseDiagram-Server-It6-v0.0.0 -> Rosa 07/12/2021: The use case diagram for the Server side of the application was created for this iteration.
+
+# Analysis
+
+## Analysis Class Diagram Client v0.0.0
+- AnalysisClassDiagramClient-It6-v0.0.0 -> 
+
+## Analysis Class Diagram Server v0.0.0
+- AnalysisClassDiagramSercer-It6-v0.0.0 -> 
+
+## Communication Diagram Client v0.1.1
+- CommunicationDiagramClient-It6-v0.0.0 -> 
+
+## Communication Diagram Server v0.0.0
+- CommunicationDiagramServer-It6-v0.0.0 -> 
+
+# Design 
+
+## Class Diagram Client v0.0.0
+- ClassDiagramClient-It6-v0.0.0 -> 
+
+## Sequence Diagram v0.0.0
+- Sequence Diagram-It6-v0.0.0 -> 
+
+# Implementation
+
+- Domain-It6-v0.0.0 -> 
+- Presentation-It6-v0.0.0 -> 
