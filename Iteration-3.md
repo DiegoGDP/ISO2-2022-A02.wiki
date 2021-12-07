@@ -1,0 +1,41 @@
+# Requirement
+
+## Textual Analysis v0.0.0
+- TextualAnalysis-It3-v0.0.0 -> Diego 07/12/2021: Textual analysis for this phase was done, as well as an alternative scenario.
+
+## Requirement Diagram v0.0.0
+- RequirementDiagram-It3-v0.0.0 -> Diego 07/12/2021: Requirement diagram made for this stage.
+
+
+## Use Case Diagram v0.0.0
+- UseCaseDiagram-Client-It3-v0.0.0 -> Diego 07/12/2021: Use case diagram for the client application done.
+- UseCaseDiagram-Server-It3-v0.0.0 -> Diego 07/12/2021: Use case diagram for the server application done.
+
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/23
+
+# Analysis
+
+## Analysis Class Diagram Client v0.0.0
+- AnalysisClassDiagramClient-It3-v0.0.0 -> 
+
+## Analysis Class Diagram Server v0.0.0
+- AnalysisClassDiagramSercer-It3-v0.0.0 -> 
+
+## Communication Diagram Client v0.0.0
+- CommunicationDiagramClient-It3-v0.0.0 -> 
+
+## Communication Diagram Server v0.0.0
+- CommunicationDiagramServer-It3-v0.0.0 -> 
+
+# Design 
+
+## Class Diagram Client v0.0.0
+- ClassDiagramClient-It3-v0.0.0 -> 
+
+## Sequence Diagram v0.0.0
+- Sequence Diagram-It3-v0.0.0 -> 
+
+# Implementation
+
+- Domain-It3-v0.0.0 -> 
+- Presentation-It3-v0.0.0 -> 
