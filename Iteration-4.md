@@ -34,7 +34,7 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/14#issue-1
 - Class Diagram It4-v0.1.0 client-> Pablo 02/12/2021: The class diagram of the client for the part of design of iteration 4 was uploaded.
 - Class Diagram It4-v0.1.1 client-> Diego, Rosa, Pablo and Angel 08/12/2021: New methods were added to the class diagram and others were edited.
 
-## Sequence Diagram It4-v0.1.0
+## Sequence Diagram v0.1.0
 - Sequence  Diagram-It4-v0.0.0-> Pablo 02/12/2021: The sequence diagram for the part of design of iteration 4 was uploaded.
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/16#issue-1069375794
