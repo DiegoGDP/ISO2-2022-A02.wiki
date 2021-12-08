@@ -19,7 +19,7 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/23
 - AnalysisClassDiagramClient-It3-v0.0.0 -> 
 
 ## Analysis Class Diagram Server v0.0.0
-- AnalysisClassDiagramSercer-It3-v0.0.0 -> 
+- AnalysisClassDiagramServer-It3-v0.0.0 -> 
 
 ## Communication Diagram Client v0.0.0
 - CommunicationDiagramClient-It3-v0.0.0 -> 
