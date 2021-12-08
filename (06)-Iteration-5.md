@@ -1,7 +1,7 @@
 # Requirement
 
 ## Textual Analysis v0.0.0
-- TextualAnalysis-It5-v0.0.0 -> Ángel 07/12/2021:
+- TextualAnalysis-It5-v0.0.0 -> Ángel 07/12/2021: The requirements for the Iteration 5 were extracted from the list of requirements. Alternative scenarios have been added.
 
 ## Requirement Diagram v0.0.0
 - RequirementDiagram-It5-v0.0.0 -> Ángel 07/12/2021:
