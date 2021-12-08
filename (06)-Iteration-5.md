@@ -8,8 +8,8 @@
 
 
 ## Use Case Diagram v0.0.0
-- UseCaseDiagram-Client-It5-v0.0.0 -> Ángel 07/12/2021:
-- UseCaseDiagram-Server-It5-v0.0.0 -> Ángel 07/12/2021:
+- UseCaseDiagram-Client-It5-v0.0.0 -> Ángel 07/12/2021: The use case diagram for the Client side of the application was created for this iteration.
+- UseCaseDiagram-Server-It5-v0.0.0 -> Ángel 07/12/2021: The use case diagram for the Server side of the application was created for this iteration.
 
 Corresponding issue:
 
