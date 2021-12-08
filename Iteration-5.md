@@ -19,7 +19,7 @@ Corresponding issue:
 - AnalysisClassDiagramClient-It5-v0.0.0 -> 
 
 ## Analysis Class Diagram Server v0.0.0
-- AnalysisClassDiagramSercer-It5-v0.0.0 -> 
+- AnalysisClassDiagramServer-It5-v0.0.0 -> 
 
 ## Communication Diagram Client v0.0.0
 - CommunicationDiagramClient-It5-v0.0.0 -> 
