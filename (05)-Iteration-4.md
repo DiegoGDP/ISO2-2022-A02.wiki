@@ -44,4 +44,4 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/16#issue-1
 - Presentation-It4-v0.0.0 -> Rosa 22/11/2021: Diego, Pablo, Rosa, Ángel and Marcos 08/12/2021: UI_Patient updated with new features.
 
 Corresponding commits: 
-https://github.com/DiegoGDP/ISO2-2022-A02/compare/Iteration1
+https://github.com/DiegoGDP/ISO2-2022-A02/compare/Iteration4
