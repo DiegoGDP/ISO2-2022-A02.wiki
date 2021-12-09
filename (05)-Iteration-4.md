@@ -22,7 +22,7 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/12
 ## Analysis Diagram Client v0.0.0 
 - Analysis Diagram It4-v0.0.0 client-> Carolina 01/12/2021: The analysis diagram of the client refering to the analysis part of the iteration 4 was uploaded.
 
-Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/14#issue-1068084983
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/14
 
 # Design
 
@@ -37,7 +37,7 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/14#issue-1
 ## Sequence Diagram v0.1.0
 - SequenceDiagramIt4-v0.1.0-> Pablo 02/12/2021: The sequence diagram for the part of design of iteration 4 was uploaded.
 
-Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/16#issue-1069375794
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/16
 
 # Implementation
 - Domain-It4-v0.0.0 -> Diego, Pablo, Rosa, Ángel and Marcos 08/12/2021: PatientManager updated with new features.
