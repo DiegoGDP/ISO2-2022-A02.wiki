@@ -35,9 +35,9 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/15
 
 # Design 
 
-## Class Diagram v0.1.1
-- ClassDiagram-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram for the client side was added.
-- ClassDiagram-It2-v0.1.1 -> Diego and Ángel 02/12/2021: Virus logic added, as well as some minor fixes.
+## Class Diagram Client v0.1.1
+- ClassDiagramClient-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram for the client side was added.
+- ClassDiagramClient-It2-v0.1.1 -> Diego and Ángel 02/12/2021: Virus logic added, as well as some minor fixes.
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/11
 
@@ -54,7 +54,6 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/13
 - Domain-It2-v0.0.0 -> Ángel 02/12/2021: Virus and VirusManager were added.
 - Presentation-It2-v0.0.0 -> Diego 02/12/2021: All user interfaces related to this iteration were added to the presentation layer.
 - Presentation-It2-v0.0.1 -> Rosa 08/12/2021: Smaller updates were performed to have a correct use of maven dependencies
-
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/18
 Corresponding commits: https://github.com/DiegoGDP/ISO2-2022-A02/compare/Iteration2
