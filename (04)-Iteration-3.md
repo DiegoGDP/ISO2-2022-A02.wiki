@@ -16,16 +16,16 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/23
 # Analysis
 
 ## Analysis Class Diagram Client v0.0.0
-- AnalysisClassDiagramClient-It3-v0.0.0 -> 
+- AnalysisClassDiagramClient-It3-v0.0.0 -> Ángel 09/12/2021: The different classes for the client analysis diagram have been added.
 
 ## Analysis Class Diagram Server v0.0.0
-- AnalysisClassDiagramServer-It3-v0.0.0 -> 
+- AnalysisClassDiagramServer-It3-v0.0.0 -> Ángel 09/12/2021: The different classes for the server analysis diagram have been added.
 
 ## Communication Diagram Client v0.0.0
-- CommunicationDiagramClient-It3-v0.0.0 -> 
+- CommunicationDiagramClient-It3-v0.0.0 -> Ángel 09/12/2021: The different classes for the client communication diagram have been added.
 
 ## Communication Diagram Server v0.0.0
-- CommunicationDiagramServer-It3-v0.0.0 -> 
+- CommunicationDiagramServer-It3-v0.0.0 -> Ángel 09/12/2021: The different classes for the server communication diagram have been added.
 
 # Design 
 
