@@ -34,6 +34,9 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/46
 ## Class Diagram Client v0.0.0
 - ClassDiagramClient-It6-v0.0.0 -> 
 
+## Class Diagram Server v0.0.0
+- ClassDiagramServer-It6-v0.0.0 -> 
+
 ## Sequence Diagram v0.0.0
 - Sequence Diagram-It6-v0.0.0 -> 
 
