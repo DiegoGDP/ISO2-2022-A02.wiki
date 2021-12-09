@@ -11,21 +11,23 @@
 - UseCaseDiagram-Client-It6-v0.0.0 -> Rosa 07/12/2021: The use case diagram for the Client side of the application was created for this iteration.
 - UseCaseDiagram-Server-It6-v0.0.0 -> Rosa 07/12/2021: The use case diagram for the Server side of the application was created for this iteration.
 
-Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/22#issue-1073487128
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/22
 
 # Analysis
 
 ## Analysis Class Diagram Client v0.0.0
-- AnalysisClassDiagramClient-It6-v0.0.0 -> 
+- AnalysisClassDiagramClient-It6-v0.0.0 -> Diego 09/12/2021: Analysis class diagram for the client side done.
 
 ## Analysis Class Diagram Server v0.0.0
-- AnalysisClassDiagramServer-It6-v0.0.0 -> 
+- AnalysisClassDiagramServer-It6-v0.0.0 -> Diego 09/12/2021: Analysis class diagram for the server side done.
 
 ## Communication Diagram Client v0.0.0
-- CommunicationDiagramClient-It6-v0.0.0 -> 
+- CommunicationDiagramClient-It6-v0.0.0 -> Diego 09/12/2021: Communication diagram for the client application done.
 
 ## Communication Diagram Server v0.0.0
-- CommunicationDiagramServer-It6-v0.0.0 -> 
+- CommunicationDiagramServer-It6-v0.0.0 -> Diego 09/12/2021: Communication diagram for the server application done.
+
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/46
 
 # Design 
 
