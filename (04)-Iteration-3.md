@@ -27,15 +27,19 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/23
 ## Communication Diagram Server v0.0.0
 - CommunicationDiagramServer-It3-v0.0.0 -> Ángel 09/12/2021: The different classes for the server communication diagram have been added.
 
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/32
+
 # Design 
 
-## Class Diagram v0.0.0
-- ClassDiagram-It3-v0.0.0 -> 
+## Class Diagram Client v0.0.0
+- ClassDiagramClient-It3-v0.0.0 -> 
+
+## Class Diagram Server v0.0.0
+- ClassDiagramServer-It3-v0.0.0 -> 
 
 ## Sequence Diagram v0.0.0
 - Sequence Diagram-It3-v0.0.0 -> 
 
 # Implementation
-
 - Domain-It3-v0.0.0 -> 
 - Presentation-It3-v0.0.0 -> 
