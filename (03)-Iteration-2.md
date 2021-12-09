@@ -53,7 +53,9 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/13
 - Domain-It2-v0.0.0 -> Marcos 02/12/2021: Patient, PatientManager and Infection addded.
 - Domain-It2-v0.0.0 -> Ángel 02/12/2021: Virus and VirusManager were added.
 - Presentation-It2-v0.0.0 -> Diego 02/12/2021: All user interfaces related to this iteration were added to the presentation layer.
-- Presentation-It2-v0.0.1 -> Rosa 08/12/2021: Smaller updates were performed to have a correct use of maven dependencies
+- Presentation-It2-v0.0.1 -> Rosa 08/12/2021: Smaller updates were performed to have a correct use of maven dependencies.
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/18
 Corresponding commits: https://github.com/DiegoGDP/ISO2-2022-A02/compare/Iteration2
+
+DISCLAIMER: persistence layer is not implemented here, since it is inherited from iteration 1.
