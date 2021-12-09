@@ -16,16 +16,18 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/31#issue-1
 # Analysis
 
 ## Analysis Class Diagram Client v0.0.0
-- AnalysisClassDiagramClient-It5-v0.0.0 -> 
+- AnalysisClassDiagramClient-It5-v0.0.0 -> Pablo 09/12/2021: Analysis diagram for the client of the application was created for this iteration.
 
 ## Analysis Class Diagram Server v0.0.0
-- AnalysisClassDiagramServer-It5-v0.0.0 -> 
+- AnalysisClassDiagramServer-It5-v0.0.0 -> Pablo 09/12/2021: Analysis diagram for the server of the application was created for this iteration.
 
 ## Communication Diagram Client v0.0.0
-- CommunicationDiagramClient-It5-v0.0.0 -> 
+- CommunicationDiagramClient-It5-v0.0.0 -> Pablo 09/12/2021: Communication diagram for the client of the application was created for this iteration.
 
 ## Communication Diagram Server v0.0.0
-- CommunicationDiagramServer-It5-v0.0.0 -> 
+- CommunicationDiagramServer-It5-v0.0.0 -> Pablo 09/12/2021: Communication diagram for the server of the application was created for this iteration.
+
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/44#issue-1075501624
 
 # Design 
 
