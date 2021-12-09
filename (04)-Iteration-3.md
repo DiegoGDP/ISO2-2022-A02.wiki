@@ -29,8 +29,8 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/23
 
 # Design 
 
-## Class Diagram Client v0.0.0
-- ClassDiagramClient-It3-v0.0.0 -> 
+## Class Diagram v0.0.0
+- ClassDiagram-It3-v0.0.0 -> 
 
 ## Sequence Diagram v0.0.0
 - Sequence Diagram-It3-v0.0.0 -> 
