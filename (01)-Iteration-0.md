@@ -31,4 +31,4 @@ The current version of the calendar is the following, after modifying it because
 https://docs.google.com/document/d/1dnij77AqjvZCSDvmENNm2Y5M3hruh_jc/edit?usp=sharing&ouid=118316617235107714363&rtpof=true&sd=true
 
 ![November](https://user-images.githubusercontent.com/91602510/143019646-d366b377-a20f-4971-a296-b7eb101b2869.png)
-![December](https://user-images.githubusercontent.com/91602510/143019658-d383763d-fe17-4b79-beb4-6ed454f12536.png)
+![December](https://user-images.githubusercontent.com/91602510/145406501-c98e9d90-3917-42ed-8e41-d7b6a9f6eb16.png)
