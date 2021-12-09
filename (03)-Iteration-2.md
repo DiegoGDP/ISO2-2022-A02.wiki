@@ -35,14 +35,13 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/15
 
 # Design 
 
-## Class Diagram Client v0.1.1
-- ClassDiagramClient-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram for the client side was added.
-- ClassDiagramClient-It2-v0.1.1 -> Diego and Ángel 02/12/2021: Virus logic added, as well as some minor fixes.
+## Class Diagram v0.1.1
+- ClassDiagram-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram for the client side was added.
+- ClassDiagram-It2-v0.1.1 -> Diego and Ángel 02/12/2021: Virus logic added, as well as some minor fixes.
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/11
 
 ## Sequence Diagram v0.1.0
-
 - Sequence Diagram-It2-v0.0.0 -> Marcos and Rosa 30/11/2021: Create sequence diagram for the manage database use case.
 - Sequence Diagram-It2-v0.1.0 -> Marcos and Rosa 02/12/2021: Several changes were performed during this day meeting according to domain classes.
 
