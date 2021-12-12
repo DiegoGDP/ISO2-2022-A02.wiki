@@ -32,14 +32,14 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/46
 # Design 
 
 ## Class Diagram Client v0.0.0
-- ClassDiagramClient-It6-v0.0.0 -> 
+- ClassDiagramClient-It6-v0.0.0 -> Pablo 10/12/2021: Class diagram for the client was uploaded.
 
 ## Class Diagram Server v0.0.0
-- ClassDiagramServer-It6-v0.0.0 -> 
+- ClassDiagramServer-It6-v0.0.0 -> Pablo 10/12/2021: Class diagram for the server was uploaded.
 
 ## Sequence Diagram v0.0.0
-- Sequence Diagram-It6-v0.0.0 -> Rosa 09/12/2021: Sequence diagram was created
-
+- Sequence Diagram-It6-v0.0.0 -> Rosa 09/12/2021: Sequence diagram was created.
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/45#issue-1075502239
 # Implementation
 
 - Domain-It6-v0.0.0 -> 
