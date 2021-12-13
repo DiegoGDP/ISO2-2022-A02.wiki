@@ -32,17 +32,19 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/44
 # Design 
 
 ## Class Diagram Client v0.0.0
-- ClassDiagramClient-It5-v0.0.0 -> Marcos 13/12/2021: Corresponding classes were created
+- ClassDiagramClient-It5-v0.0.0 -> Marcos 10/12/2021: Corresponding classes were created.
 
 ## Class Diagram Server v0.0.0
-- ClassDiagramServer-It5-v0.0.0 -> Marcos 13/12/2021: Corresponding classes were created
+- ClassDiagramServer-It5-v0.0.0 -> Marcos 10/12/2021: Corresponding classes were created.
 
 ## Sequence Diagram v0.0.0
-- Sequence Diagram-It5-v0.0.0 -> Marcos 13/12/2021: Sequence diagram created
+- Sequence Diagram-It5-v0.0.0 -> Marcos 10/12/2021: Sequence diagram created.
 
 https://github.com/DiegoGDP/ISO2-2022-A02/issues/51
 
 # Implementation
 
-- Domain-It5-v0.0.0 -> 
-- Presentation-It5-v0.0.0 -> 
+- Domain-It5-v0.0.0 -> Diego 13/12/2021: VaccineManager added to the project.
+- Presentation-It5-v0.0.0 -> Rosa 13/12/2021: UI_Patient updated with a new method.
+
+Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/50
