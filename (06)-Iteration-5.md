@@ -32,13 +32,13 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/44
 # Design 
 
 ## Class Diagram Client v0.0.0
-- ClassDiagramClient-It5-v0.0.0 -> 
+- ClassDiagramClient-It5-v0.0.0 -> Marcos 13/12/2021: Corresponding classes were created
 
 ## Class Diagram Server v0.0.0
-- ClassDiagramServer-It5-v0.0.0 -> 
+- ClassDiagramServer-It5-v0.0.0 -> Marcos 13/12/2021: Corresponding classes were created
 
 ## Sequence Diagram v0.0.0
-- Sequence Diagram-It5-v0.0.0 -> 
+- Sequence Diagram-It5-v0.0.0 -> Marcos 13/12/2021: Sequence diagram created
 
 # Implementation
 
