@@ -44,5 +44,5 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/45#issue-1
 
 # Implementation
 
-- Domain-It6-v0.0.0 -> 
-- Presentation-It6-v0.0.0 -> 
+- Domain-It6-v0.0.0 -> Ángel 13/12/2021: StatisticsManager updated with new features.
+- Presentation-It6-v0.0.0 -> Pablo 13/12/2021: UI_Statictics updated with new features.
