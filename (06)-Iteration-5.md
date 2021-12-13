@@ -40,6 +40,8 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/44
 ## Sequence Diagram v0.0.0
 - Sequence Diagram-It5-v0.0.0 -> Marcos 13/12/2021: Sequence diagram created
 
+https://github.com/DiegoGDP/ISO2-2022-A02/issues/51
+
 # Implementation
 
 - Domain-It5-v0.0.0 -> 
