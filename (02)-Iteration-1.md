@@ -1,10 +1,13 @@
 # Requirement
 ## Textual Analysis v0.0.1
 - TextualAnalysis-It1-v0.0.0 -> Diego 16/11/2021: The requirements for iteration 1 were extracted from the whole list of requirements.
+![imagen](https://user-images.githubusercontent.com/92089186/146362405-5246f11b-cbd6-419d-afad-7c9b2805cd8a.png)
 - TextualAnalysis-It1-v0.0.1 -> Diego 17/11/2021: Alternative scenarios were added to the textual analysis, specifying possible errors that could take while the user is logging in.
+![imagen](https://user-images.githubusercontent.com/92089186/146362488-e8f0b44c-3968-4b74-b7bb-dc166939e9be.png)
 ## Requirement Diagram v0.0.0
 - RequirementDiagram-It1-v0.0.0 -> Diego 16/11/2021: The requirement diagram for the functional requirements indicated for this iteration was created.
-![imagen](
+![imagen](https://user-images.githubusercontent.com/92089186/146362622-2a3e3c0d-ef65-48a1-88e7-fd06c10bd160.png)
+![imagen](https://user-images.githubusercontent.com/92089186/146362723-30657309-ae5b-48a2-a910-a5fc599171a4.png)
 ## Use Case Diagram v0.0.0
 - UseCaseDiagram-It1-v0.0.0 -> Diego 16/11/2021: An use case diagram was also created for the purpose of this iteration.
 
