@@ -19,6 +19,7 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/5
 ## Analysis Class Diagram Client v0.1.0
 - AnalysisClassDiagram Client-It1-v0.0.0 -> Ángel 17/11/2021: The different classes for the client analysis diagram have been added.
 - AnalysisClassDiagram Client-It1-v0.1.0 -> Ángel 23/11/2021: The different users for the client analysis diagram have been added.
+![imagen](https://user-images.githubusercontent.com/92089186/146363688-947ce54b-c747-402a-9ab8-0ada8dd8fb37.png)
 
 ## Analysis Class Diagram Server v0.1.0
 - AnalysisClassDiagram Server-It1-v0.0.0 -> Ángel 17/11/2021: The different classes for the server analysis diagram have been added.
