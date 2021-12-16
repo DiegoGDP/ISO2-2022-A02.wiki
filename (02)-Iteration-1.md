@@ -7,6 +7,8 @@
 ## Use Case Diagram v0.0.0
 - UseCaseDiagram-It1-v0.0.0 -> Diego 16/11/2021: An use case diagram was also created for the purpose of this iteration.
 
+![imagen](https://user-images.githubusercontent.com/92089186/146360523-81294966-918b-4395-9d10-561aa18ce595.png)
+
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/5
 
 # Analysis
