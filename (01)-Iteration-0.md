@@ -32,3 +32,19 @@ https://docs.google.com/document/d/1t0VxutMA0LIyXI9ntbNsyigBvknokuQA/edit?usp=sh
 
 ![November](https://user-images.githubusercontent.com/91602510/143019646-d366b377-a20f-4971-a296-b7eb101b2869.png)
 ![December](https://user-images.githubusercontent.com/91602510/145406501-c98e9d90-3917-42ed-8e41-d7b6a9f6eb16.png)
+
+#Versioning 
+
+The aim of versioning is the assignment of a unique version identifier to specific states of software configuration items, usually for a specific purpose, such as the publication/release of a software product or the specification of a particular baseline. A release is identified by a combination of a release number and a version number. The naming convention for a Release depends on the type of release being delivered. There are three types of releases:
+ 
+- Major: releases are designated as major if the application functionality is significantly altered.
+- Minor: a release is defined as minor for all other fixes, enhancements or maintenance and provides backward compatibility to previous releases.
+- Patch: patch releases are delivered only in emergency cases for high priority problems that may impact the application’s production environment execution or processing capabilities.
+
+For all of this, we decided to follow the next model:
+We have used a simple model where every version is named after 3 numbers, in a format X.Y.Z. 
+When updating the software, if the change is small (especially bug fixes), we increase Y. This will be used whenever we have a minor type of release.
+However, if a new feature is added we increase Y, and if the change is more important and big enough to have a great impact in the software, we increas X directly. This will be used whenever we have a major type of release.
+When adding a patch version to the software (when we perform changes compatible with previous versions, this is correcting wrong behavior) we increase Z. This is a patch type of release.
+
+This way is easier to identify the versions as well as the improvements and changes in each one. 
