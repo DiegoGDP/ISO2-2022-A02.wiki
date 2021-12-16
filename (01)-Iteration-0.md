@@ -8,11 +8,11 @@ we stated that we will work on 6 iterations corresonding to 6 use cases.
 It is also calculated the cost of each iteration and the total cost, corresponding to the
 amount of hours dedicated that has been estimated
 
-### Members cost
+## Members cost
 
 All members of the team are assumed to have the same knowledge so all of them will be paid 20€/h.
 
-### Functional requirements
+## Functional requirements
 
 ![FunctionalRequirements](https://user-images.githubusercontent.com/91602510/146362366-964cc28a-9206-478e-b381-b0393c83df48.png)
 
@@ -25,7 +25,7 @@ All these functional requirements will be grouped in 6 use cases:
 - UC 5, “Generate a vaccination schedule” for FR 8
 - UC 6, “Generate statistics and analysis production” for FR 9
 
-### Software Architecture
+## Software Architecture
 
 *Client/Server model:*
 Server architecture refers to the architecture of a computer network in which many remote processors, known as "clients", request and receive service from a centralized system, i.e., a host computer called server.
@@ -33,22 +33,22 @@ Since in our program, people from the medical staff will be continuously modifyi
 
 ![SoftwareArchitecture](https://user-images.githubusercontent.com/91602510/146362630-cf7d416e-232c-434b-8443-42141a31a24f.png)
 
-### Project plan
+## Project plan
 
-- Server application:
+### Server plan:
 ![ServerPlan](https://user-images.githubusercontent.com/91602510/146362942-2f9a3998-6ecf-45b1-9a8d-3752f66b879b.png)
 
-- Client application:
+### Client plan:
 ![ClientPlan](https://user-images.githubusercontent.com/91602510/146363070-9ec88738-fa9d-4802-b540-e8ac7fea0b35.png)
 
-- Total:
+### Final plan
 ![TotalPlan](https://user-images.githubusercontent.com/91602510/146363160-41a91e30-ff02-4c86-92d9-9d066ec018b1.png)
 
-### Total cost
+## Total cost
 
 To calculate the cost of the project we have to sum the total hours, which make a total of 419h, and multiply it by the cost of each hour, adding the cost of iteration 0 (250€) = 8630€.
 
-### Project duration
+## Project duration
 
 - Iteration 1:  56 hours.
 - Iteration 2: 197 hours.
