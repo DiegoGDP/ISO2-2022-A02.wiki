@@ -16,10 +16,23 @@ In this initial iteration we created a plannification time table in where
 it is represented how the iterations will be worked on, by overlapping them.
 All of this is represented by the following time table:
 
-https://docs.google.com/document/d/1xLe7hXSHI32sztkZoyHN86yZw59RNjIA/edit?usp=sharing&ouid=118316617235107714363&rtpof=true&sd=true
-
 ![it1_4_plan](https://user-images.githubusercontent.com/91946698/142451896-82d2b923-4fc3-42c8-9f21-87cc605c546c.PNG)
 ![it5_6](https://user-images.githubusercontent.com/91946698/142451973-c8014b67-7128-467d-a293-6f6469316724.PNG)
+
+_Overlaps:_
+-Use cases 1 & 2: they overlap starting from testing in use case 1 so there is no problem. 
+-Use cases 2 & 4: use case 2 overlaps with use case 4 design stage , as part of the diagrams of use case 2 can be derived to use case 4.Y al terminar la implementación del 2, se puede comenzar con la implementación del 4 , como es algo similar se pueden pasar ciertas cosas.
+-Use case 4 with use cases 3, 5 & 6: each of them overlap starting from the testing stage, apparently, there will not be any problem as use case 4 is only a consult one, it does not affect any other requisite stage of other use cases.
+-Use cases 3, 5 & 6: are done in parallel: they are not dependent, as every one of them only needs to work with the database, so they do not affect the others.
+
+_Employees:_
+R1 - Diego
+R2 - Ángel
+R3 - Rosa
+R4 - Pablo
+R5 - Marcos
+R6 - Carolina
+
 
 # Calendar
 
