@@ -43,6 +43,8 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/4
 ![imagen](https://user-images.githubusercontent.com/92089186/146364576-52b6d41f-913f-49f5-98f0-0f4b3d4dade7.png)
 ## Sequence Diagram v0.0.0
 - Sequence Diagram-It1-v0.0.0 -> Carolina and Marcos 22/11/2021: Create sequence diagram for login and the alternative case.
+![imagen](https://user-images.githubusercontent.com/92089186/146364819-ab8b478d-9815-4254-ba28-ad55c8e65bfe.png)
+![imagen](https://user-images.githubusercontent.com/92089186/146364940-e2f43feb-adb8-4542-a69b-a13b9519be21.png)
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/2
 
