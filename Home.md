@@ -10,6 +10,17 @@ Also it will be added the documentation relating to the testing of each iteratio
 # Meetings
 To work on the project in group and perform the important decisions we had to face, we established several meetings. We wrote down the improvements we did each day and the future tasks the group members must work on. The documents recording all of the meetings are the following: (organized in order of day)
 
+# ISO2-2022-A02
+
+This is the laboratory project of group A02, for the course 2021/2022, developed by: 
+
+- Rosa Álvarez Valero -> 
+- Pablo Cubero Gil -> Fifa master
+- Ángel Domenech Sánchez
+- Diego Guerrero del Pozo -> Proyect boss
+- Marcos Lozano Romero -> Control management
+- Carolina Sánchez-Medina Gómez -> Secretary
+
 ## _Meeting - 07/10/2021_
 https://docs.google.com/document/d/1X9QJP_47-JIcZlaf9JDZzO6PMPQzLVcKhpVZJwBNO5U/edit?usp=sharing
 
