@@ -35,10 +35,10 @@ Since in our program, people from the medical staff will be continuously modifyi
 
 ## Project plan
 
-### Server plan:
+### Server plan
 ![ServerPlan](https://user-images.githubusercontent.com/91602510/146362942-2f9a3998-6ecf-45b1-9a8d-3752f66b879b.png)
 
-### Client plan:
+### Client plan
 ![ClientPlan](https://user-images.githubusercontent.com/91602510/146363070-9ec88738-fa9d-4802-b540-e8ac7fea0b35.png)
 
 ### Final plan
