@@ -14,7 +14,7 @@ To work on the project in group and perform the important decisions we had to fa
 
 This is the laboratory project of group A02, for the course 2021/2022, developed by: 
 
-- Rosa Álvarez Valero -> 
+- Rosa Álvarez Valero 
 - Pablo Cubero Gil 
 - Ángel Domenech Sánchez
 - Diego Guerrero del Pozo -> Proyect boss
