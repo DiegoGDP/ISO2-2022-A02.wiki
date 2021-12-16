@@ -41,8 +41,6 @@ to plannificate every day workload for each iteration, by following the plannifi
 We considered weekends and the 6th and 8th of December as days off.
 The current version of the calendar is the following, after modifying it because of a delay in implementation in iteration 1: 
 
-https://docs.google.com/document/d/1t0VxutMA0LIyXI9ntbNsyigBvknokuQA/edit?usp=sharing&ouid=116014717556506389469&rtpof=true&sd=true
-
 ![November](https://user-images.githubusercontent.com/91602510/143019646-d366b377-a20f-4971-a296-b7eb101b2869.png)
 ![December](https://user-images.githubusercontent.com/91602510/145406501-c98e9d90-3917-42ed-8e41-d7b6a9f6eb16.png)
 ![December2](https://user-images.githubusercontent.com/91602510/146361437-984788d0-6b1a-4586-a8f2-b33f8a7a27af.png)
