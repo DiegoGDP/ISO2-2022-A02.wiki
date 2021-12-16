@@ -43,5 +43,5 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/32
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/47
 
 # Implementation
-- Domain-It3-v0.0.0 -> 
-- Presentation-It3-v0.0.0 -> 
+- Domain-It3-v0.0.0 -> Marcos 14/12/2021 : Domain classes implemented
+- Presentation-It3-v0.0.0 -> Carolina 14/12/2021 : Presentation classes implemented
