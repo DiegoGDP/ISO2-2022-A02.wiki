@@ -33,7 +33,7 @@ https://docs.google.com/document/d/1t0VxutMA0LIyXI9ntbNsyigBvknokuQA/edit?usp=sh
 ![November](https://user-images.githubusercontent.com/91602510/143019646-d366b377-a20f-4971-a296-b7eb101b2869.png)
 ![December](https://user-images.githubusercontent.com/91602510/145406501-c98e9d90-3917-42ed-8e41-d7b6a9f6eb16.png)
 
-#Versioning 
+# Versioning 
 
 The aim of versioning is the assignment of a unique version identifier to specific states of software configuration items, usually for a specific purpose, such as the publication/release of a software product or the specification of a particular baseline. A release is identified by a combination of a release number and a version number. The naming convention for a Release depends on the type of release being delivered. There are three types of releases:
  
