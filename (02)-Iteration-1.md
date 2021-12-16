@@ -4,11 +4,12 @@
 - TextualAnalysis-It1-v0.0.1 -> Diego 17/11/2021: Alternative scenarios were added to the textual analysis, specifying possible errors that could take while the user is logging in.
 ## Requirement Diagram v0.0.0
 - RequirementDiagram-It1-v0.0.0 -> Diego 16/11/2021: The requirement diagram for the functional requirements indicated for this iteration was created.
+![imagen](
 ## Use Case Diagram v0.0.0
 - UseCaseDiagram-It1-v0.0.0 -> Diego 16/11/2021: An use case diagram was also created for the purpose of this iteration.
 
 ![imagen](https://user-images.githubusercontent.com/92089186/146360523-81294966-918b-4395-9d10-561aa18ce595.png)
-
+![imagen](https://user-images.githubusercontent.com/92089186/146360909-6e9a7334-e5d9-42c9-891b-85379828285d.png)
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/5
 
 # Analysis
