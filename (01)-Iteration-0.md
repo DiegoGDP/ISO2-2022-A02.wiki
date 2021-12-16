@@ -6,9 +6,61 @@ For this we created a document with all the requirements analysis, grouping them
 in several use cases that will be developed on several iterations. Afer all of the discussion
 we stated that we will work on 6 iterations corresonding to 6 use cases. 
 It is also calculated the cost of each iteration and the total cost, corresponding to the
-amount of hours dedicated that has been estimated. In the following document, it is shown the initial statement analysis: 
+amount of hours dedicated that has been estimated
 
-https://docs.google.com/document/d/1hPxwOpbOdyRMLV7qhKCswa-vJQl4VzSQovb38p20_yc/edit?usp=sharing
+### Members cost
+
+All members of the team are assumed to have the same knowledge so all of them will be paid 20€/h.
+
+### Functional requirements
+
+![FunctionalRequirements](https://user-images.githubusercontent.com/91602510/146362366-964cc28a-9206-478e-b381-b0393c83df48.png)
+
+All these functional requirements will be grouped in 6 use cases: 
+
+- UC 1, “User authentication” for FR 1
+- UC 2, “Manage database” for FR 2, 3, 4, 6, 7
+- UC 3, “Manage preventive information campaigns” for FR 10
+- UC 4, “Detection and monitoring of infected people” for FR 5
+- UC 5, “Generate a vaccination schedule” for FR 8
+- UC 6, “Generate statistics and analysis production” for FR 9
+
+### Software Architecture
+
+*Client/Server model:*
+Server architecture refers to the architecture of a computer network in which many remote processors, known as "clients", request and receive service from a centralized system, i.e., a host computer called server.
+Since in our program, people from the medical staff will be continuously modifying data, and doing some changes, we have decided that this is the architecture that fits better.
+
+![SoftwareArchitecture](https://user-images.githubusercontent.com/91602510/146362630-cf7d416e-232c-434b-8443-42141a31a24f.png)
+
+### Project plan
+
+Server application:
+![ServerPlan](https://user-images.githubusercontent.com/91602510/146362942-2f9a3998-6ecf-45b1-9a8d-3752f66b879b.png)
+
+Client application:
+![ClientPlan](https://user-images.githubusercontent.com/91602510/146363070-9ec88738-fa9d-4802-b540-e8ac7fea0b35.png)
+
+Total:
+![TotalPlan](https://user-images.githubusercontent.com/91602510/146363160-41a91e30-ff02-4c86-92d9-9d066ec018b1.png)
+
+### Total cost
+
+To calculate the cost of the project we have to sum the total hours, which make a total of 419h, and multiply it by the cost of each hour, adding the cost of iteration 0 (250€) = 8630€.
+
+### Project duration
+
+- Iteration 1:  56 hours.
+- Iteration 2: 197 hours.
+- Iteration 3: 38 hours.
+- Iteration 4: 31 hours.
+- Iteration 5: 45 hours.
+- Iteration 6: 52 hours.
+- Total: 419 hours.
+
+After designing a calendar, scheduling every phase of RADIT for every member, following the planning, we can see that the project will be finished by the 9th of December, taking into account that 6th and 8th of December are not working days, as well as the weekends. But some issues may appear which would make the project last longer, leaving us margin days to fix this, and also dedicated to maintenance.
+This makes for a total of 16 days of work, which does not correspond to the total 419 hours, as the workload is shared by all 6 members, and some iterations are overlapped.
+
 
 # Planification
 
