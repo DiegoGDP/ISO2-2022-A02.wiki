@@ -50,3 +50,6 @@ https://docs.google.com/document/d/1LoIklqjLVvR6uLCLgbdlvMHXM9QX56RIlzh1fXJY8Uc/
 
 ## _Meeting - 09/12/2021_
 https://docs.google.com/document/d/1hqfApjl4F4WOU6oCQKbEBdGnZQT65veFCwCAhh7AplI/edit?usp=sharing
+
+## _Meeting - 16/12/2021_
+https://docs.google.com/document/d/1v-oOzevGMYt6010AnaZjo2JLBxCSBIi_3mEV8OS3Ffg/edit?usp=sharing
