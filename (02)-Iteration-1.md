@@ -11,14 +11,15 @@
 ## Use Case Diagram v0.0.0
 - UseCaseDiagram-It1-v0.0.0 -> Diego 16/11/2021: An use case diagram was also created for the purpose of this iteration.
 
-![imagen](https://user-images.githubusercontent.com/92089186/146360523-81294966-918b-4395-9d10-561aa18ce595.png)
-![imagen](https://user-images.githubusercontent.com/92089186/146360909-6e9a7334-e5d9-42c9-891b-85379828285d.png)
+![imagen](https://user-images.githubusercontent.com/92089186/146362960-1c7a2693-dde3-46d9-b220-6d3fb5ac2b5a.png)
+![imagen](https://user-images.githubusercontent.com/92089186/146363205-4c054d40-0187-4596-8377-0fb375d9d91e.png)
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/5
 
 # Analysis
 ## Analysis Class Diagram Client v0.1.0
 - AnalysisClassDiagram Client-It1-v0.0.0 -> Ángel 17/11/2021: The different classes for the client analysis diagram have been added.
 - AnalysisClassDiagram Client-It1-v0.1.0 -> Ángel 23/11/2021: The different users for the client analysis diagram have been added.
+
 ## Analysis Class Diagram Server v0.1.0
 - AnalysisClassDiagram Server-It1-v0.0.0 -> Ángel 17/11/2021: The different classes for the server analysis diagram have been added.
 - AnalysisClassDiagram Server-It1-v0.1.0 -> Ángel 23/11/2021: Correction of the users and classes for the server analysis diagram have been added.
