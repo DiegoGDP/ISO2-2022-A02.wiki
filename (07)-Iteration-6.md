@@ -48,8 +48,12 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/46
 ## Class Diagram Client v0.0.0
 - ClassDiagramClient-It6-v0.0.0 -> Pablo 10/12/2021: Class diagram for the client was uploaded.
 
+![image](https://user-images.githubusercontent.com/91946698/146808863-f6f028f5-76e3-44c0-9060-f0c9c5bd624f.png)
+
 ## Class Diagram Server v0.0.0
 - ClassDiagramServer-It6-v0.0.0 -> Pablo 10/12/2021: Class diagram for the server was uploaded.
+
+![image](https://user-images.githubusercontent.com/91946698/146808929-53d095fe-a573-4b46-b935-08fea0122599.png)
 
 ## Sequence Diagram v0.0.0
 - Sequence Diagram-It6-v0.0.0 -> Rosa 09/12/2021: Sequence diagram was created.
