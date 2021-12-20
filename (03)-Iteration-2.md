@@ -63,6 +63,7 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/11
 - Sequence Diagram-It2-v0.1.0 -> Marcos and Rosa 02/12/2021: Several changes were performed during this day meeting according to domain classes.
 
 ![image](https://user-images.githubusercontent.com/91946698/146793088-15f7d440-a84b-42a2-aa3f-eb597047572a.png)
+![image](https://user-images.githubusercontent.com/91946698/146794580-7a41b77b-cf50-454f-8843-7f92f5f1f616.png)
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/13
 
