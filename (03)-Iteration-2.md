@@ -56,6 +56,11 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/15
 
 ![image](https://user-images.githubusercontent.com/91946698/146792692-b29cf0dd-d79f-4766-a9ff-8155c233ed01.png)
 
+## Class Diagram Server v0.1.1
+- ClassDiagramServer-It2-v0.0.0 -> Diego and Ángel 30/11/2021: The class diagram for the server side was added.
+
+![image](https://user-images.githubusercontent.com/91946698/146801664-da53d0da-def0-4e55-af2d-3b8dfcf8113b.png)
+
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/11
 
 ## Sequence Diagram v0.1.0
