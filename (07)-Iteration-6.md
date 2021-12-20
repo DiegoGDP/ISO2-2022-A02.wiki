@@ -59,6 +59,7 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/46
 - Sequence Diagram-It6-v0.0.0 -> Rosa 09/12/2021: Sequence diagram was created.
 
 ![image](https://user-images.githubusercontent.com/91946698/146809068-0d448adf-6952-4cdf-b026-6985408e26c0.png)
+![image](https://user-images.githubusercontent.com/91946698/146809736-a05ff28d-80cd-477e-9e4d-21460a98bd2d.png)
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/45#issue-1075502239
 
