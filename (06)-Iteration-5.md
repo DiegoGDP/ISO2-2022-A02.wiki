@@ -59,6 +59,7 @@ Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/44
 - Sequence Diagram-It5-v0.0.0 -> Marcos 10/12/2021: Sequence diagram created.
 
 ![image](https://user-images.githubusercontent.com/91946698/146805342-d49bbe9e-cde0-439c-8f01-18c005bd7b58.png)
+![image](https://user-images.githubusercontent.com/91946698/146805705-a3340d05-dac4-4a23-8fc6-85dac0af0210.png)
 
 Corresponding issue: https://github.com/DiegoGDP/ISO2-2022-A02/issues/51
 
