@@ -9,7 +9,7 @@ This is the laboratory project of group A02, for the course 2021/2022, developed
 - Ángel Domenech Sánchez -> Member(Angel.Domenech@alu.uclm.es)
 - Diego Guerrero del Pozo -> Proyect boss (Diego.Guerrero@alu.uclm.es)
 - Marcos Lozano Romero -> Control management (Marcos.Lozano2@alu.uclm.es)
-- Carolina Sánchez-Medina Gómez -> Secretary(Carolina.Sanchez12@alu.uclm.es)
+- Carolina Sánchez-Medina Gómez -> Secretary (Carolina.Sanchez12@alu.uclm.es)
 
 # Introduction
 
@@ -19,7 +19,7 @@ You can find the iterations documentation on each page of the wiki. On the right
 Also it will be added the documentation relating to the testing of each iteration for the whole software product.
 
 # Meetings
-To work on the project in group and perform the important decisions we had to face, we established several meetings. We wrote down the improvements we did each day and the future tasks the group members must work on. The documents recording all of the meetings are the following: (organized in order of day)
+To work on the project in group and perform the important decisions we had to face, we established several meetings. We wrote down the improvements we did each day and the future tasks the group members must work on. The documents recording all of the meetings are the following (organized in order of day):
 
 ## _Meeting - 07/10/2021_
 https://docs.google.com/document/d/1X9QJP_47-JIcZlaf9JDZzO6PMPQzLVcKhpVZJwBNO5U/edit?usp=sharing
