@@ -1,5 +1,19 @@
 # Group assessment
 
+Through all this course what we have learned the most is to work in teams, as well as to cooperate with other colleagues. We have also discovered the importance of task assignment and organization. Our first big problem arose at the beginning, when we had no idea where to start or what to do, so we where kind of lost. However, step by step we started to improve, develop new skills, and gained a better understanding on the given task. The difficulty was not in the implementation of the software, it was in cooperating and synchronizing, doing things as a workteam, and not having a pattern to follow; we could just rely on our own decisions ("It's your design, your decission").
+In our opinion, during this course, we have made a lot of effort on learning how to work with new tools as GitHub or Maven. This made our experience in other subjects better, letting us work in teams better. For this, we think that we have achieved a better level of maturity in this field.
+We have also discovered some of our weak points as:
+* We were nowhere close to know how real software is developed.
+* At the beginning, it was harder for us to work in teams.
+* It was also hard to adapt to new complex tools like JUnit, GitHub, Maven...
+* Following a schedule was something new for us too.
+But also we found out new unknown strengths:
+* Making everyone play a big role in the project.
+* Each of the members keep working and doing their assigned tasks during the whole project.
+* Being able to create a pleasant and comfortable workplace.
+* Become self-taught persons, to learn on our own.
+For this reasons and others, we believe that we deserve a mark of 8'5 or 9, because while there are some improvable aspects of the project (Pull requests, as example), we believe that we have adjusted to the developed scheduled, cumplimented most of the requirements... But the most important thing is that we have gain a lot of experience doing this project, so, if we had to do it again, we would be able to do it in a much shorter ammount of time.
+
 # Personal assessment
 
 ## Rosa Álvarez Valero
