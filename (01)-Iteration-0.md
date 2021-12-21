@@ -29,6 +29,9 @@ All these functional requirements will be grouped in 6 use cases:
 ### Client
 ![image](https://user-images.githubusercontent.com/92093258/146924882-f16f3623-c5e8-4ea3-bbeb-67ea4bb88d92.png)
 
+### Server
+![image](https://user-images.githubusercontent.com/92093258/146925171-563bb580-eea8-47bd-8df0-652e7a199738.png)
+
 
 ## Software Architecture
 
