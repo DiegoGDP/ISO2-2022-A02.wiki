@@ -7,6 +7,7 @@ We have also discovered some of our weak points as:
 * At the beginning, it was harder for us to work in teams.
 * It was also hard to adapt to new complex tools like JUnit, GitHub, Maven...
 * Following a schedule was something new for us too.<br/>
+
 But also we found out new unknown strengths:
 * Making everyone play a big role in the project.
 * Each of the members keep working and doing their assigned tasks during the whole project.
@@ -19,6 +20,7 @@ For this reasons and others, we believe that we deserve a mark of 8'5 or 9, beca
 Compare the initial developer we were with the developer we'll be by the end of the course. In which part we have improved (no implementation), mark we feel we have...
 
 ## Rosa Álvarez Valero
+During this project I have understood how difficult it can get to work as a team to develope and produce software. We had to keep everything very well organized which having a job this big can get quite complex, so thanks to this, I got a more practical idea on how real companies or developer teams work together to reach a common objective. At first it was very difficult but thanks to the the documentation and the examples of previous years we could come up with solutions to the things I (and the rest of the team) couldn't understand. I think I helped my team a lot in everything I could and I got very invested because I wanted everything to end up well. 
 
 ## Pablo Cubero Gil
 For this practice (maybe the biggest practice that we have ever done until now), working in terms of a group and under a plan just to develop a software in an optimal way (referring to budget facts and some other from a resource view) has helped us realizing how important is that, better said mandatory. We came to this course working in almost all practices in an individual way, so we couldn't learn the different advantages that we can obtain when a group where all members are involved in all the process of the development of a software, until this course, where we have learnt a large list of principles that are not so far from our future in the world of work.
