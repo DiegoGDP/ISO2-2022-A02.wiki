@@ -25,6 +25,11 @@ All these functional requirements will be grouped in 6 use cases:
 - UC 5, “Generate a vaccination schedule” for FR 8
 - UC 6, “Generate statistics and analysis production” for FR 9
 
+## General Use Case Diagram 
+### Client
+![image](https://user-images.githubusercontent.com/92093258/146924882-f16f3623-c5e8-4ea3-bbeb-67ea4bb88d92.png)
+
+
 ## Software Architecture
 
 *Client/Server model:*
