@@ -21,6 +21,7 @@ Compare the initial developer we were with the developer we'll be by the end of 
 ## Rosa Álvarez Valero
 
 ## Pablo Cubero Gil
+For this practice (maybe the biggest practice that we have ever done until now), working in terms of a group and under a plan just to develop a software in an optimal way (referring to budget facts and some other from a resource view) has helped us realizing how important is that, better said mandatory. We came to this course working in almost all practices in an individual way, so we couldn't learn the different advantages that we can obtain when a group where all members are involved in all the process of the development of a software, until this course, where we have learnt a large list of principles that are not so far from our future in the world of work.
 
 ## Ángel Domenech Sánchez
 
