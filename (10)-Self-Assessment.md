@@ -30,4 +30,6 @@ Compare the initial developer we were with the developer we'll be by the end of 
 
 ## Carolina Sánchez-Medina Gómez
 In this job, I have learned many things, one of them, and from my point of view the most important, has been to work in a group, the fact of working in a group for a common software, developing it as if we were in a company collaborating. I took a very good experience, in my opinion the best laboratory of the whole career, and I also took some very good colleagues, and some very good people, with great knowledge, good working skills, hard-working, efficient, and with a big heart. 
+Personally, I think I have given the best of me, although sometimes it is hard to adapt to changes, but day by day I have been working on that, with patience and dedication. 
+Honestly, I would give myself a grade of 8 or so because I have been working hard every day. 
 
