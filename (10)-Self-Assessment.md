@@ -16,6 +16,8 @@ For this reasons and others, we believe that we deserve a mark of 8'5 or 9, beca
 
 # Personal assessment
 
+Compare the initial developer we were with the developer we'll be by the end of the course. In which part we have improved (no implementation), mark we feel we have...
+
 ## Rosa Álvarez Valero
 
 ## Pablo Cubero Gil
