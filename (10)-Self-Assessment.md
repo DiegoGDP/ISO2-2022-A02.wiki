@@ -11,7 +11,7 @@ But also we found out new unknown strengths:
 * Making everyone play a big role in the project.
 * Each of the members keep working and doing their assigned tasks during the whole project.
 * Being able to create a pleasant and comfortable workplace.
-* Become self-taught persons, to learn on our own.
+* Become self-taught persons, to learn on our own.<br/>
 For this reasons and others, we believe that we deserve a mark of 8'5 or 9, because while there are some improvable aspects of the project (Pull requests, as example), we believe that we have adjusted to the developed scheduled, cumplimented most of the requirements... But the most important thing is that we have gain a lot of experience doing this project, so, if we had to do it again, we would be able to do it in a much shorter ammount of time.
 
 # Personal assessment
