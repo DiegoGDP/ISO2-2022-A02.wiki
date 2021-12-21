@@ -6,8 +6,8 @@ We have also discovered some of our weak points as:
 * We were nowhere close to know how real software is developed.
 * At the beginning, it was harder for us to work in teams.
 * It was also hard to adapt to new complex tools like JUnit, GitHub, Maven...
-* Following a schedule was something new for us too.
-<br><br/>But also we found out new unknown strengths:
+* Following a schedule was something new for us too.<br/>
+But also we found out new unknown strengths:
 * Making everyone play a big role in the project.
 * Each of the members keep working and doing their assigned tasks during the whole project.
 * Being able to create a pleasant and comfortable workplace.
