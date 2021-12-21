@@ -6,7 +6,7 @@ This is the laboratory project of group A02, for the course 2021/2022, developed
 
 - Rosa Álvarez Valero -> Member ( Rosa.Alvarez@alu.uclm.es)
 - Pablo Cubero Gil -> Member (Pablo.Cubero@alu.uclm.es)
-- Ángel Domenech Sánchez -> Member(Angel.Domenech@alu.uclm.es)
+- Ángel Domenech Sánchez -> Member (Angel.Domenech@alu.uclm.es)
 - Diego Guerrero del Pozo -> Proyect boss (Diego.Guerrero@alu.uclm.es)
 - Marcos Lozano Romero -> Control management (Marcos.Lozano2@alu.uclm.es)
 - Carolina Sánchez-Medina Gómez -> Secretary (Carolina.Sanchez12@alu.uclm.es)
