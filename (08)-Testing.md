@@ -6,7 +6,7 @@ This exercise was done by Pablo Cubero Gil and Marcos Lozano Romero:
 
 ## Exercise 2
 This exercise was done by Rosa Álvarez Valero and Carolina Sánchez-Medina Gómez:
-(Link al repositorio)
+https://github.com/Carolinasanchez12/A.02-TestingExercise2
 
 ## Exercise 3
 This exercise was done by Ángel Domenech Sánchez and Diego Guerrero del Pozo:
