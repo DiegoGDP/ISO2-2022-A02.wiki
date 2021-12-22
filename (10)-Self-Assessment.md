@@ -12,7 +12,7 @@ But also we found out new unknown strengths:
 * Making everyone play a big role in the project.
 * Each of the members keep working and doing their assigned tasks during the whole project.
 * Being able to create a pleasant and comfortable workplace.
-* Become self-taught persons, to learn on our own.<br/>
+* Become self-taught persons, to learn on our own.<br/><br/>
 For this reasons and others, we believe that we deserve a mark of 8'5 or 9, because while there are some improvable aspects of the project (Pull requests, as example), we believe that we have adjusted to the developed scheduled, cumplimented most of the requirements... But the most important thing is that we have gain a lot of experience doing this project, so, if we had to do it again, we would be able to do it in a much shorter ammount of time.
 
 # Personal assessment
@@ -28,6 +28,7 @@ For this practice (maybe the biggest practice that we have ever done until now),
 ## Ángel Domenech Sánchez
 
 ## Diego Guerrero del Pozo
+For me, the hardest task in this project was not to actually do it, but to figure out where and how to start. This project has been a long journey composed of many-hours sessions on trying to understand how Github, Maven, JUnit... works, how we could take advantage of this tools and to interiorize that knowledge. For this reasons, I strongly believe that I have achieved a better level of maturity, and a better understanding on how actual companies work, which was not even close to the initial idea I had about it. Finally, I need to say that teamwork played a big role in this project. It is sometimes hard to actually do projects in work, but each of my colleagues were willing to do it, making this project a lot easier than it could be with a different group. About my own mark, I honestly think that I deserve a mark close to those of my partners; we all did a great and equitative job.
 
 ## Marcos Lozano Romero
 
