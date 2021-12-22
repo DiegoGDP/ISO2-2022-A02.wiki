@@ -3,10 +3,10 @@
 In this iteration 0 we have reviewed the proyect in several meeting (all of this is reflected on the meeting documents) to analyze the 
 workload of the proyect and the statement of the given problem.
 For this we created a document with all the requirements analysis, grouping them
-in several use cases that will be developed on several iterations. Afer all of the discussion
-we stated that we will work on 6 iterations corresonding to 6 use cases. 
+in several use cases that will be developed on several iterations. After all of the discussion
+we stated that we will work on 6 iterations corresponding to 6 use cases. 
 It is also calculated the cost of each iteration and the total cost, corresponding to the
-amount of hours dedicated that has been estimated
+amount of hours dedicated that has been estimated.
 
 ## Members cost
 
