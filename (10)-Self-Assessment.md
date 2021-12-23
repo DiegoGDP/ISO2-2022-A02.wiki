@@ -35,6 +35,8 @@ For me, the hardest task in this project was not to actually do it, but to figur
 ## Marcos Lozano Romero
 For me this practice has become a mentality change in the way to develop software, since now all practices we have done were focus on a asses as in a certain lenguaje or tecnology, but no where close to the way sofware is develop in the real world and the problems that it has. During the develop of the practice many problems appeared most of them becosue of the lack of an global view of the project, that now i think i have a much better undertanding of how to develop in teams and a better level of maturity.
 In my opinion this practice is teached in the way it should, i have loved being lost and having to make decisions (most of the things i have learned was by doing things wrong and realizing that could be done better).
+Finnaly, I think give my self a grade of 9 as the one for the rest of the teams, we have learned from each other and doing a great job in the end.
+
 
 
 ## Carolina Sánchez-Medina Gómez
