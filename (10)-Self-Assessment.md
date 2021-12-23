@@ -17,8 +17,6 @@ For this reasons and others, we believe that we deserve a mark of 8'5 or 9, beca
 
 # Personal assessment
 
-Compare the initial developer we were with the developer we'll be by the end of the course. In which part we have improved (no implementation), mark we feel we have...
-
 ## Rosa Álvarez Valero
 During this project I have understood how difficult it can get to work as a team to develope and produce software. We had to keep everything very well organized which having a job this big can get quite complex, so thanks to this, I got a more practical idea on how real companies or developer teams work together to reach a common objective. At first it was very difficult but thanks to the the documentation and the examples of previous years we could come up with solutions to the things I (and the rest of the team) couldn't understand. I think I helped my team a lot in everything I could and I got very invested because I wanted everything to end up well. 
 
