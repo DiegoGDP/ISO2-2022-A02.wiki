@@ -2,7 +2,7 @@ For testing phase, we have implemented both the tests and the reports in separat
 
 ## Exercise 1
 This exercise was done by Pablo Cubero Gil and Marcos Lozano Romero:
-(Link al repositorio)
+https://github.com/marcosLozano2/-ISO2-2021--Testing-P1
 
 ## Exercise 2
 This exercise was done by Rosa Álvarez Valero and Carolina Sánchez-Medina Gómez:
